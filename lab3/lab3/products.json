@@ -1,0 +1,50 @@
+[
+  {
+    "Name": "iPhone 15",
+    "Brand": "Apple",
+    "Category": "Смартфони",
+    "Price": 39999.00,
+    "Quantity": 12,
+    "WarrantyMonths": 12
+  },
+  {
+    "Name": "Galaxy S24",
+    "Brand": "Samsung",
+    "Category": "Смартфони",
+    "Price": 34999.00,
+    "Quantity": 8,
+    "WarrantyMonths": 12
+  },
+  {
+    "Name": "ThinkPad E14",
+    "Brand": "Lenovo",
+    "Category": "Ноутбуки",
+    "Price": 28500.50,
+    "Quantity": 5,
+    "WarrantyMonths": 24
+  },
+  {
+    "Name": "WH-1000XM5",
+    "Brand": "Sony",
+    "Category": "Навушники",
+    "Price": 11999.00,
+    "Quantity": 20,
+    "WarrantyMonths": 12
+  },
+  {
+    "Name": "Bravia 55\"",
+    "Brand": "Sony",
+    "Category": "Телевізори",
+    "Price": 32000.00,
+    "Quantity": 3,
+    "WarrantyMonths": 24
+  },
+  {
+    "Name": "USB-C кабель 1м",
+    "Brand": "Baseus",
+    "Category": "Аксесуари",
+    "Price": 250.00,
+    "Quantity": 150,
+    "WarrantyMonths": 6
+  }
+]
